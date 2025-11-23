@@ -1,0 +1,68 @@
+/* Fundo geral bem rosa e suave */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #ffd6e8, #ffb3d9, #ffc6e2);
+    font-family: "Georgia", serif;
+    color: #5a0033;
+}
+
+/* Caixa da carta */
+.carta {
+    width: 90%;
+    max-width: 700px;
+    margin: 60px auto;
+    background: rgba(255, 240, 247, 0.9);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 0 25px rgba(255, 120, 170, 0.4);
+    border: 2px solid #ff8fbc;
+    backdrop-filter: blur(4px);
+}
+
+/* Título */
+h1 {
+    text-align: center;
+    font-size: 2.2rem;
+    color: #cc005e;
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-weight: bold;
+    text-shadow: 0 0 8px rgba(255, 100, 160, 0.3);
+}
+
+/* Texto da carta */
+p {
+    line-height: 1.8;
+    font-size: 1.05rem;
+    color: #5a0033;
+    white-space: pre-line;
+}
+
+/* Rodapé */
+footer {
+    margin-top: 30px;
+    font-size: 1.2rem;
+    text-align: right;
+    color: #cc005e;
+    font-weight: bold;
+}
+
+/* Detalhe decorativo */
+.carta::before {
+    content: "💗";
+    font-size: 3rem;
+    position: absolute;
+    opacity: 0.25;
+    top: 20px;
+    left: 20px;
+}
+
+.carta::after {
+    content: "💗";
+    font-size: 3rem;
+    position: absolute;
+    opacity: 0.25;
+    bottom: 20px;
+    right: 20px;
+}
